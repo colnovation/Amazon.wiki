@@ -1,7 +1,7 @@
 ## Harnessing the Power of Volara’s Software on Amazon Alexa
 
 Las Vegas, Nevada – December 1, 2017 -- This morning’s keynote address from Amazon Chief Technology Officer, Werner Vogels,examined the potential of Amazon Alexa in the enterprise and highlighted the measurable business impact that Volara’s Voice Hub for the Hospitality Industry is already having at hotels across the country.
-
+![](http://www.thebaynet.com/media/photos/gallery/f533bffa-9d92-4a6d-894b-49ad1fffcfb3.jpeg)
 Volara has been collaborating with Amazon Web Services (AWS) over the past year to deploy and manage Amazon Echo Dot devices in hotels across the country. The devices leverage the just announced Alexa for Business and run Volara’s software - which enables local management of the voice-based interactions engaging guests and seamlessly integrates those interactions into the leading technologies operating in hotels today.
 
 Werner Vogel’s assertions about the efficiency gains and positive experience of engaging with Amazon Alexa are proven out in the utilization data Volara is seeing at leading hotels across the country. Volara is voice automating an average of:
