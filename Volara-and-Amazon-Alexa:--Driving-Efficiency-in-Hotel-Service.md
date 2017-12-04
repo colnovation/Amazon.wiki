@@ -7,6 +7,7 @@ Volara has been collaborating with Amazon Web Services (AWS) over the past year 
 Werner Vogel’s assertions about the efficiency gains and positive experience of engaging with Amazon Alexa are proven out in the utilization data Volara is seeing at leading hotels across the country. Volara is voice automating an average of:
 
 ● 240 item and service requests per 1,000 occupied room nights
+
 ● 700 guest questions about the hotel and surrounding area per 1,000 occupied room nights
 
 Traditionally, guests have called down to the front desk on the landline telephone found in every guest room.  This antiquated and resource-intensive practice is being eliminated.  Today, Volara is saving hotels 12 hours of staff time per 1,000 occupied room nights.  
@@ -14,14 +15,19 @@ Traditionally, guests have called down to the front desk on the landline telepho
 With Volara and Amazon Alexa’s collaboration hoteliers are able to:
 
 ● Answer questions about the hotel and surrounding area
+
 ● Receive and route item and service requests
+
 ● Provide recommendations from the concierge
+
 ● Create truly remarkable voice-based guest experiences
 
 These experiences are unique to, and consistent with, the hotel brand, but have included:
 
 ● Personalized arrival greetings from local celebrities
+
 ● Custom-branded games built uniquely for hotel guests
+
 ● Hotel-curated musical experiences in the guest room
 
 **Volara -** in collaboration with AWS - has put hotel services at the top of over 400,000 guests’ tongues and smiles across each one of their faces.
